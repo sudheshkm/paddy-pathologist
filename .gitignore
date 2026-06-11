@@ -1,0 +1,27 @@
+# Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local machine settings
+local.properties
+
+# Mac
+.DS_Store
+
+# APK / Bundle outputs
+*.apk
+*.aab
+
+# AI models
+*.onnx
+
+# Logs
+*.log
+*.DS_Store*.onnx
+*.onnx
+*.onnx

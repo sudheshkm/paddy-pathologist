@@ -1,0 +1,192 @@
+<resources>
+    <string name="app_name">Paddy Pathologist</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- English -->
+    <string name="intro">Grow Smarter, Farm Better\nBLB and Rice Disease Detection App</string>
+    <string name="how_to_use">How to use: Capture or upload rice leaf image to detect BLB stages.</string>
+    <string name="get_started">Get Started</string>
+    <string name="watch_demo">Watch Demo</string>
+    <string name="help">Help</string>
+
+    <!-- Menu -->
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+
+    <!-- Labels -->
+    <string name="captured_image">Captured image</string>
+    <string name="classified_as">Classified as</string>
+
+
+    <string name="launch_gallery">Launch Gallery</string>
+    <string name="auto_capture_button">Auto Capture</string>
+
+
+    <!-- Slideshow -->
+    <string name="slideshow_image_1">Healthy Rice Leaf</string>
+    <string name="slideshow_image_2">Rice Blast Disease</string>
+    <string name="slideshow_image_3">Bacterial Blight</string>
+    <string name="slideshow_image_4">Brown Spot Disease</string>
+
+    <!-- Capture -->
+    <string name="capture_photo">Capture Photo</string>
+    <string name="splash_screen_logo">Splash Logo</string>
+
+    <!-- Language -->
+    <string name="select_language_prompt">Choose language</string>
+    <string name="language_icon_desc">Language icon</string>
+
+    <!-- Registration -->
+    <string name="user_registration">USER REGISTRATION</string>
+    <string name="enter_name">Enter name</string>
+    <string name="mobile_number">Mobile number</string>
+    <string name="location">Location</string>
+    <string name="fetching_location">Fetching location...</string>
+    <string name="select_state">Select State</string>
+    <string name="select_district">Select District</string>
+    <string name="select_block">Select Block</string>
+    <string name="select_rice_variety">Select Rice Variety</string>
+    <string name="select_crop_duration">Select Crop Duration</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="please_fill_all_fields">Please fill all fields</string>
+    <string name="registered_successfully">Registered Successfully!</string>
+    <string name="location_permission_required">Location permission required!</string>
+    <string name="please_enable_location">Please enable location services</string>
+    <string name="please_wait_location">Please wait for location to be available</string>
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="loading">Loading...</string>
+    <string name="select_language">Select Language</string>
+    <string name="segmentation">segmentation_result</string>
+    <string name="segmentation_result">segmentation_result</string>
+    <string name="processing">processing</string>
+    <string name="register_button">User Registration</string>
+
+
+    <!-- Scan options -->
+    <string name="camera_permission_required">Camera permission required</string>
+    <string name="capture_cancelled">Capture cancelled</string>
+    <string name="failed_to_get_image">Failed to get captured image</string>
+    <string name="onnx_model_not_ready">ONNX model not ready</string>
+    <string name="processing_image">Processing image, please wait...</string>
+    <string name="segmentation_successful">Segmentation successful!</string>
+    <string name="segmentation_failed_null_bitmap">Segmentation failed: returned null bitmap</string>
+    <string name="segmentation_failed_null_result">Segmentation failed: null result</string>
+    <string name="failed_to_process_image">Failed to process image</string>
+    <string name="failed_to_load_onnx">Failed to load ONNX model</string>
+    <string name="error_creating_file">Error creating image file</string>
+    <string name="no_camera_app">No camera app found</string>
+    <string name="storage_permission_required">Storage permission required</string>
+
+    <!-- Scan Options Activity -->
+    <string name="welcome_message">Identify rice leaf diseases using the options below.</string>
+    <string name="auto_capture">Auto Capture Mode </string>
+    <string name="manual_capture">Manual Capture Mode</string>
+    <string name="choose_from_gallery">Choose from Gallery</string>
+
+
+    <!-- Segmentation Result Activity -->
+    <string name="no_image_found">No image found</string>
+    <string name="rice_leaf_detected">Rice leaf detected (%d%%)</string>
+    <string name="not_rice_leaf">Not seems to be a rice leaf (%d%%), please try again.</string>
+    <string name="segmentation_failed">Segmentation failed. Please try again.</string>
+    <string name="segmentation_result_null">Segmentation result is null</string>
+    <string name="check_disease">Check Disease</string>
+    <string name="check_disease_disabled">Check Disease</string>
+    <string name="detection_successful">✓ Detection successful! Confidence: %d%%</string>
+    <string name="low_confidence">Low confidence: %d%%</string>
+    <string name="suggestion_improve_quality">Try improving image quality or get a clearer leaf photo</string>
+    <string name="suggestion_clearer_image">Try getting a clearer, well-lit leaf image</string>
+    <string name="suggestion_better_lighting">Try better lighting and focus on the leaf</string>
+    <string name="suggestion_leaf_not_recognized">Leaf type may not be recognized. Try a different rice leaf</string>
+    <string name="failed_to_load_image">Failed to load image</string>
+
+
+    <!-- Check Disease Activity -->
+    <string name="no_image_provided">No image provided</string>
+    <string name="failed_to_read_image">Failed to read image</string>
+    <string name="image_loading_failed">Image loading failed</string>
+    <string name="classification_failed">Disease classification failed</string>
+    <string name="classification_error">Classification error</string>
+    <string name="analyzing_image">Analyzing image...</string>
+    <string name="view_remedies">View Remedies</string>
+    <string name="disease_result_format">Disease: %s (%d%%)</string>
+    <string name="severity_label">Severity</string>
+
+    <!-- Disease Names -->
+    <string name="disease_blb">Bacterial Leaf Blight (BLB)</string>
+    <string name="disease_brown_spot">Brown Spot</string>
+    <string name="disease_healthy">Healthy Leaf</string>
+    <string name="disease_leaf_blast">Leaf Blast</string>
+    <string name="disease_tungro">Tungro</string>
+
+    <!-- Severity Stages -->
+    <string name="severity_stage_1">Stage 1 (Mild)</string>
+    <string name="severity_stage_2">Stage 2 (Moderate)</string>
+    <string name="severity_stage_3">Stage 3 (Severe)</string>
+    <string name="severity_stage_4">Stage 4 (Critical)</string>
+    <string name="severity_stage_5">Stage 5 (Very Critical)</string>
+
+
+    <!-- Remedies Activity -->
+    <string name="disease_info_loading">Loading disease information...</string>
+    <string name="remedies_section_title">Recommended Remedies</string>
+    <string name="contact_officer_section">Agricultural Officer Contact</string>
+    <string name="loading_officer_info">Loading officer information...</string>
+    <string name="contact_via_sms">Contact via SMS</string>
+    <string name="go_home">Home</string>
+    <string name="new_scan">New Scan</string>
+    <string name="disease_info_format">%s Detected (%s%%)</string>
+    <string name="severity">Severity</string>
+    <string name="officer_info_format">Officer for %s\nMobile: %s</string>
+    <string name="no_officer_found">No officer found for %s block</string>
+    <string name="officer_info_not_available">Officer information not available</string>
+    <string name="sms_sent_success">SMS sent to agricultural officer</string>
+
+    <!-- SMS Message Template -->
+    <string name="sms_message_template">Farm Alert: %1$s (%2$s) from %3$s, %4$s block. Crop: %5$s (%6$s). Detected: %7$s %8$s. Please contact.</string>
+
+    <!-- Remedy Titles -->
+    <string name="remedy_1_title">Immediate Action</string>
+    <string name="remedy_2_title">Chemical Treatment</string>
+    <string name="remedy_3_title">Preventive Measures</string>
+
+    <!-- BLB Remedies -->
+    <string name="blb_remedy_1">Remove and burn infected plants immediately to prevent spread</string>
+    <string name="blb_remedy_2">Spray Streptomycin sulfate or Copper-based bactericides</string>
+    <string name="blb_remedy_3">Use disease-free seeds and maintain proper field sanitation</string>
+
+    <!-- Brown Spot Remedies -->
+    <string name="brown_spot_remedy_1">Apply balanced fertilizers to improve plant health</string>
+    <string name="brown_spot_remedy_2">Spray Mancozeb or Carbendazim fungicides</string>
+    <string name="brown_spot_remedy_3">Avoid water stress and maintain proper irrigation</string>
+
+    <!-- Leaf Blast Remedies -->
+    <string name="leaf_blast_remedy_1">Remove infected leaves and maintain field hygiene</string>
+    <string name="leaf_blast_remedy_2">Apply Tricyclazole or Isoprothiolane fungicides</string>
+    <string name="leaf_blast_remedy_3">Use resistant varieties and avoid excess nitrogen</string>
+
+    <!-- Tungro Remedies -->
+    <string name="tungro_remedy_1">Rogue infected plants and control green leafhopper vectors</string>
+    <string name="tungro_remedy_2">Apply systemic insecticides like Imidacloprid</string>
+    <string name="tungro_remedy_3">Grow resistant varieties and synchronous planting</string>
+
+    <!-- Healthy Plant Advice -->
+    <string name="healthy_remedy_1">Continue good agricultural practices and regular monitoring</string>
+    <string name="healthy_remedy_2">Maintain proper nutrient balance and irrigation</string>
+    <string name="healthy_remedy_3">Implement crop rotation and field sanitation</string>
+
+    <!-- General Remedies -->
+    <string name="general_remedy_1">Consult agricultural officer for specific recommendations</string>
+    <string name="general_remedy_2">Maintain proper field hygiene and monitoring</string>
+    <string name="general_remedy_3">Use certified seeds and follow recommended practices</string>
+
+</resources>

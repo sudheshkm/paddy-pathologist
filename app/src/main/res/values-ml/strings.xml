@@ -1,0 +1,161 @@
+<resources>
+    <string name="app_name">പാഡി പാത്തോളജിസ്റ്റ്</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="navigation_drawer_open">നാവിഗേഷൻ ഡ്രോയർ തുറക്കുക</string>
+    <string name="navigation_drawer_close">നാവിഗേഷൻ ഡ്രോയർ അടയ്ക്കുക</string>
+    <string name="nav_header_title">ആൻഡ്രോയിഡ് സ്റ്റുഡിയോ</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">നാവിഗേഷൻ ഹെഡർ</string>
+    <string name="action_settings">ക്രമീകരണങ്ങൾ</string>
+
+    <string name="intro">കർഷകർക്ക് കൂടുതൽ സ്മാർട്ട് ആയി വളരാൻ സഹായിക്കുന്ന\nBLB  നെല്ല് രോഗം കണ്ടെത്തൽ ആപ്പ്</string>
+    <string name="how_to_use">ഉപയോഗിക്കുന്ന വിധം: BLB ഘട്ടങ്ങൾ കണ്ടെത്താൻ നെല്ലിൻറെ ഇലയുടെ ചിത്രം പകർത്തുക അല്ലെങ്കിൽ അപ്‌ലോഡ് ചെയ്യുക.</string>
+    <string name="get_started">ആരംഭിക്കുക</string>
+    <string name="watch_demo">ഡെമോ കാണുക</string>
+    <string name="help">സഹായം</string>
+
+    <string name="menu_home">ഹോം</string>
+    <string name="menu_gallery">ഗാലറി</string>
+    <string name="menu_slideshow">സ്ലൈഡ്‌ഷോ</string>
+    <string name="captured_image">പകർത്തിയ ചിത്രം</string>
+    <string name="classified_as">വർഗ്ഗീകരിച്ചത്</string>
+
+    <string name="launch_gallery">ഗാലറി തുറക്കുക</string>
+
+    <string name="auto_capture_button">ഓട്ടോ പകർത്തൽ</string>
+
+
+    <string name="slideshow_image_1">ആരോഗ്യകരമായ നെല്ലിൻ ഇല</string>
+    <string name="slideshow_image_2">നെല്ലിൻറെ ബ്ലാസ്റ്റ് രോഗം</string>
+    <string name="slideshow_image_3">ബാക്ടീരിയൽ ബ്ലൈറ്റ്</string>
+    <string name="slideshow_image_4">ബ്രൗൺ സ്പോട്ട് രോഗം</string>
+    <string name="capture_photo">ഫോട്ടോ പകർത്തുക</string>
+    <string name="splash_screen_logo">ലോഗോ</string>
+    <string name="select_language_prompt">ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="language_icon_desc">ഭാഷ ഐക്കൺ</string>
+    <string name="select_language">ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+
+    <string name="user_registration">ഉപയോക്തൃ രജിസ്ട്രേഷൻ</string>
+    <string name="enter_name">പേര് നൽകുക</string>
+    <string name="mobile_number">മൊബൈൽ നമ്പർ</string>
+    <string name="location">ലൊക്കേഷൻ</string>
+    <string name="fetching_location">ലൊക്കേഷൻ വിവരം ലഭിക്കുന്നു...</string>
+    <string name="select_state">സംസ്ഥാനം തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_district">ജില്ല തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_block">ബ്ലോക്ക് പഞ്ചായത്ത് തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_rice_variety">വിത്ത് ഇനം തിരഞ്ഞെടുക്കുക</string>
+    <string name="select_crop_duration">വിളയുടെ ദൈർഘ്യം തിരഞ്ഞെടുക്കുക</string>
+    <string name="submit_report">സമർപ്പിക്കുക</string>
+    <string name="please_fill_all_fields">ദയവായി എല്ലാ ഫീൽഡുകളും പൂരിപ്പിക്കുക</string>
+    <string name="registered_successfully">വിജയകരമായി രജിസ്റ്റർ ചെയ്തു!</string>
+    <string name="location_permission_required">ലൊക്കേഷൻ അനുമതി ആവശ്യമാണ്!</string>
+    <string name="please_enable_location">ദയവായി ലൊക്കേഷൻ സേവനങ്ങൾ പ്രവർത്തനക്ഷമമാക്കുക</string>
+    <string name="please_wait_location">ലൊക്കേഷൻ ലഭ്യമാകുന്നത് വരെ കാത്തിരിക്കുക</string>
+
+    <!-- Common -->
+    <string name="submit">സമർപ്പിക്കുക</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+    <string name="ok">ശരി</string>
+    <string name="loading">ലോഡ് ചെയ്യുന്നു...</string>
+    <string name="segmentation">വിഭാഗിക്കൽ</string>
+    <string name="segmentation_result">വിഭാഗിക്കൽ ഫലം</string>
+    <string name="processing">പ്രോസസ്സിംഗ്</string>
+    <string name="register_button">രജിസ്റ്റർ ചെയ്യുക</string>
+
+
+    <string name="camera_permission_required">ക്യാമറ അനുമതി ആവശ്യമാണ്</string>
+    <string name="capture_cancelled">ചിത്രം എടുക്കുന്നത് ഒഴിവാക്കിയിരിക്കുന്നു</string>
+    <string name="failed_to_get_image">എടുത്ത ചിത്രം ലഭിച്ചില്ല</string>
+    <string name="onnx_model_not_ready">മോഡൽ തയ്യാറല്ല</string>
+    <string name="processing_image">ചിത്രം പ്രോസസ്സ് ചെയ്യുന്നു, ദയവായി കാത്തിരിക്കുക...</string>
+    <string name="segmentation_successful">തരം തിരിക്കൽ വിജയിച്ചിരിക്കുന്നു!</string>
+    <string name="segmentation_failed_null_bitmap">തരം തിരിക്കൽ പരാജയപ്പെട്ടു</string>
+    <string name="segmentation_failed_null_result">തരം തിരിക്കൽ പരാജയപ്പെട്ടു: ശൂന്യമായ ഫലം</string>
+    <string name="failed_to_process_image">ചിത്രം പ്രോസസ്സ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു</string>
+    <string name="failed_to_load_onnx">മോഡൽ ലോഡ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു</string>
+    <string name="error_creating_file">ചിത്രം സ്റ്റോർ ചെയ്യുന്നതിൽ പരാജയപെട്ടു</string>
+    <string name="no_camera_app">ക്യാമറ അപ്ലിക്കേഷൻ കണ്ടെത്താനായില്ല</string>
+    <string name="storage_permission_required">സ്റ്റോറേജ് അനുമതി ആവശ്യമാണ്</string>
+
+    <!-- Scan Options Activity -->
+    <string name="welcome_message">നെല്ലിന്റെ ഇലരോഗങ്ങൾ തിരിച്ചറിയാൻ താഴെയുള്ള ഓപ്ഷനുകൾ ഉപയോഗിക്കുക.</string>
+    <string name="auto_capture">ഓട്ടോമാറ്റിക്ക് രോഗനിർണയം</string>
+    <string name="manual_capture">ക്യാമറ ഉപയോഗിച്ചുള്ള രോഗനിർണയം</string>
+    <string name="choose_from_gallery">ഗാലറിയിൽ നിന്ന് തിരഞ്ഞെടുക്കുക</string>
+
+
+    <string name="no_image_found">ചിത്രമൊന്നും കണ്ടെത്തിയില്ല</string>
+    <string name="rice_leaf_detected">നെല്ലിന്റെ ഇല കണ്ടെത്തി (%d%%)</string>
+    <string name="not_rice_leaf">ഇതൊരു നെല്ലിലയാണെന്ന് തോന്നുന്നില്ല (%d%%), ദയവായി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="segmentation_failed">വിഭാഗിക്കൽ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="segmentation_result_null">വിഭാഗിക്കൽ ഫലം ശൂന്യമാണ്</string>
+    <string name="check_disease">രോഗം പരിശോധിക്കുക</string>
+    <string name="check_disease_disabled">രോഗം പരിശോധിക്കുക</string>
+    <string name="detection_successful">✓ കണ്ടെത്തൽ വിജയിച്ചു! ആത്മവിശ്വാസം: %d%%</string>
+    <string name="low_confidence">കുറഞ്ഞ ആത്മവിശ്വാസം: %d%%</string>
+    <string name="suggestion_improve_quality">ചിത്രത്തിന്റെ ഗുണനിലവാരം മെച്ചപ്പെടുത്താൻ ശ്രമിക്കുക അല്ലെങ്കിൽ കൂടുതൽ വ്യക്തമായ ഇലയുടെ ഫോട്ടോ എടുക്കുക</string>
+    <string name="suggestion_clearer_image">കൂടുതൽ വ്യക്തവും നല്ല വെളിച്ചമുള്ളതുമായ ഇലയുടെ ചിത്രം എടുക്കാൻ ശ്രമിക്കുക</string>
+    <string name="suggestion_better_lighting">നല്ല വെളിച്ചവും ഇലയിൽ ഫോക്കസ് ചെയ്യാനും ശ്രമിക്കുക</string>
+    <string name="suggestion_leaf_not_recognized">ഇലയുടെ തരം തിരിച്ചറിഞ്ഞിരിക്കില്ല. മറ്റൊരു നെല്ലില ശ്രമിക്കുക</string>
+    <string name="failed_to_load_image">ചിത്രം ലോഡ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു</string>
+
+
+    <string name="no_image_provided">ചിത്രം നൽകിയിട്ടില്ല</string>
+    <string name="failed_to_read_image">ചിത്രം വായിക്കുന്നതിൽ പരാജയപ്പെട്ടു</string>
+    <string name="image_loading_failed">ചിത്രം ലോഡ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു</string>
+    <string name="classification_failed">രോഗ വർഗ്ഗീകരണം പരാജയപ്പെട്ടു</string>
+    <string name="classification_error">വർഗ്ഗീകരണത്തിൽ പിശക്</string>
+    <string name="analyzing_image">ചിത്രം വിശകലനം ചെയ്യുന്നു...</string>
+    <string name="view_remedies">പ്രതിവിധികൾ കാണുക</string>
+    <string name="disease_result_format">രോഗം: %s (%d%%)</string>
+    <string name="severity_label">തീവ്രത</string>
+    <string name="disease_blb">ബാക്ടീരിയൽ ഇലക്കരിച്ചിൽ (BLB)</string>
+    <string name="disease_brown_spot">തവിട്ടുനിറമുള്ള പുള്ളി</string>
+    <string name="disease_healthy">ആരോഗ്യമുള്ള ഇല</string>
+    <string name="disease_leaf_blast">ഇല ബ്ലൈറ്റ്</string>
+    <string name="disease_tungro">ടങ്‌റോ</string>
+    <string name="severity_stage_1">ഘട്ടം 1 (മിതമായത്)</string>
+    <string name="severity_stage_2">ഘട്ടം 2 (സാധാരണം)</string>
+    <string name="severity_stage_3">ഘട്ടം 3 (ഗുരുതരമായത്)</string>
+    <string name="severity_stage_4">ഘട്ടം 4 (അതിഗുരുതരം)</string>
+    <string name="severity_stage_5">ഘട്ടം 5 (വളരെ ഗുരുതരം)</string>
+
+
+
+    <string name="disease_info_loading">രോഗവിവരങ്ങൾ ലോഡുചെയ്യുന്നു...</string>
+    <string name="remedies_section_title">നിർദ്ദേശിച്ച പ്രതിവിധികൾ</string>
+    <string name="contact_officer_section">കൃഷി ഓഫീസറുമായി ബന്ധപ്പെടുക</string>
+    <string name="loading_officer_info">ഓഫീസറുടെ വിവരങ്ങൾ ലോഡുചെയ്യുന്നു...</string>
+    <string name="contact_via_sms">എസ്എംഎസ് വഴി ബന്ധപ്പെടുക</string>
+    <string name="go_home">ഹോം</string>
+    <string name="new_scan">പുതിയ സ്കാൻ</string>
+    <string name="disease_info_format">രോഗം: %s (%s%%)</string>
+    <string name="severity">തീവ്രത</string>
+    <string name="officer_info_format">%s ബ്ലോക്കിലെ ഓഫീസർ\nമൊബൈൽ: %s</string>
+    <string name="no_officer_found">%s ബ്ലോക്കിനായി ഓഫീസറെ കണ്ടെത്തിയില്ല</string>
+    <string name="officer_info_not_available">ഓഫീസറുടെ വിവരങ്ങൾ ലഭ്യമല്ല</string>
+    <string name="sms_sent_success">കൃഷി ഓഫീസർക്ക് എസ്എംഎസ് അയച്ചു</string>
+    <string name="sms_message_template">ഫാം അലേർട്ട്: %3$s, %4$s ബ്ലോക്കിൽ നിന്ന് %1$s (%2$s). വിള: %5$s (%6$s). കണ്ടെത്തിയത്: %7$s %8$s. ദയവായി ബന്ധപ്പെടുക.</string>
+    <string name="remedy_1_title">അടിയന്തര നടപടി</string>
+    <string name="remedy_2_title">രാസവള ചികിത്സ</string>
+    <string name="remedy_3_title">പ്രതിരോധ നടപടികൾ</string>
+    <string name="blb_remedy_1">രോഗം പടരാതിരിക്കാൻ ബാധിച്ച ചെടികൾ ഉടൻ നീക്കം ചെയ്ത് കത്തിക്കുക</string>
+    <string name="blb_remedy_2">സ്ട്രെപ്റ്റോമൈസിൻ സൾഫേറ്റ് അല്ലെങ്കിൽ കോപ്പർ അധിഷ്ഠിത ബാക്ടീരിയനാശിനികൾ തളിക്കുക</string>
+    <string name="blb_remedy_3">രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക, കൃത്യമായ ശുചിത്വം പാലിക്കുക</string>
+    <string name="brown_spot_remedy_1">ചെടിയുടെ ആരോഗ്യം മെച്ചപ്പെടുത്താൻ സമീകൃത വളങ്ങൾ നൽകുക</string>
+    <string name="brown_spot_remedy_2">മാങ്കോസെബ് അല്ലെങ്കിൽ കാർബെൻഡാസിം കുമിൾനാശിനികൾ തളിക്കുക</string>
+    <string name="brown_spot_remedy_3">ജലത്തിന്റെ കുറവ് ഒഴിവാക്കുക, ശരിയായ ജലസേചനം നിലനിർത്തുക</string>
+    <string name="leaf_blast_remedy_1">രോഗം ബാധിച്ച ഇലകൾ നീക്കം ചെയ്യുക, വയലിൽ ശുചിത്വം പാലിക്കുക</string>
+    <string name="leaf_blast_remedy_2">ട്രൈസൈക്ലസോൾ അല്ലെങ്കിൽ ഐസോപ്രോതിയോലാൻ കുമിൾനാശിനികൾ ഉപയോഗിക്കുക</string>
+    <string name="leaf_blast_remedy_3">പ്രതിരോധശേഷിയുള്ള ഇനങ്ങൾ ഉപയോഗിക്കുക, അധിക നൈട്രജൻ ഒഴിവാക്കുക</string>
+    <string name="tungro_remedy_1">രോഗം ബാധിച്ച ചെടികൾ പറിച്ചുമാറ്റുക, പച്ച ഇലപ്പേനുകളുടെ (green leafhopper) നിയന്ത്രണം ഉറപ്പാക്കുക</string>
+    <string name="tungro_remedy_2">ഇമിഡാക്ലോപ്രിഡ് പോലുള്ള സിസ്റ്റമിക് കീടനാശിനികൾ ഉപയോഗിക്കുക</string>
+    <string name="tungro_remedy_3">പ്രതിരോധശേഷിയുള്ള ഇനങ്ങൾ വളർത്തുക, ഏകകാല നടീൽ രീതി അവലംബിക്കുക</string>
+    <string name="healthy_remedy_1">നല്ല കാർഷിക രീതികളും പതിവ് നിരീക്ഷണവും തുടരുക</string>
+    <string name="healthy_remedy_2">ശരിയായ പോഷക സന്തുലിതാവസ്ഥയും ജലസേചനവും നിലനിർത്തുക</string>
+    <string name="healthy_remedy_3">വിള പരിക്രമണവും വയൽ ശുചിത്വവും നടപ്പിലാക്കുക</string>
+    <string name="general_remedy_1">പ്രത്യേക ശുപാർശകൾക്കായി കൃഷി ഓഫീസറുമായി ബന്ധപ്പെടുക</string>
+    <string name="general_remedy_2">വയലിൽ ശരിയായ ശുചിത്വവും നിരീക്ഷണവും നിലനിർത്തുക</string>
+    <string name="general_remedy_3">സർട്ടിഫൈഡ് വിത്തുകൾ ഉപയോഗിക്കുക, നിർദ്ദേശിച്ച രീതികൾ പാലിക്കുക</string>
+
+</resources>

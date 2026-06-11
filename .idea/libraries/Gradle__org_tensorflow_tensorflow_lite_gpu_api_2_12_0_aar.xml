@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: org.tensorflow:tensorflow-lite-gpu-api:2.12.0@aar">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/d1a42236e7eb00f4f577cc9148d7af5d/transformed/jetified-tensorflow-lite-gpu-api-2.12.0/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/d1a42236e7eb00f4f577cc9148d7af5d/transformed/jetified-tensorflow-lite-gpu-api-2.12.0/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

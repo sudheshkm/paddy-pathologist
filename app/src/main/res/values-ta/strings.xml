@@ -1,0 +1,161 @@
+<resources>
+    <string name="app_name">நெல் நோய் ஆய்வாளர்</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="navigation_drawer_open">வழிசெலுத்தல் பட்டியை திறக்கவும்</string>
+    <string name="navigation_drawer_close">வழிசெலுத்தல் பட்டியை மூடவும்</string>
+    <string name="nav_header_title">ஆண்ட்ராய்டு ஸ்டுடியோ</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">வழிசெலுத்தல் தலைப்பு</string>
+    <string name="action_settings">அமைப்புகள்</string>
+
+    <string name="intro">விவசாயிகள் புத்திசாலித்தனமாக வளர\nBLB மற்றும் நெல் நோய் கண்டறியும் பயன்பாடு</string>
+    <string name="how_to_use">பயன்படுத்தும் முறை: BLB நிலைகளை கண்டறிய நெல் இலை புகைப்படம் எடுக்கவும் அல்லது பதிவேற்றவும்.</string>
+    <string name="get_started">தொடங்கவும்</string>
+    <string name="watch_demo">டெமோ பார்க்க</string>
+    <string name="help">உதவி</string>
+
+    <string name="menu_home">முகப்பு</string>
+    <string name="menu_gallery">கேலரி</string>
+    <string name="menu_slideshow">ஸ்லைட்ஷோ</string>
+    <string name="captured_image">பிடிக்கப்பட்ட படம்</string>
+    <string name="classified_as"> வகைப்படுத்தப்பட்டது</string>
+
+    <string name="launch_gallery">கேலரி திறக்கவும்</string>
+
+
+    <string name="auto_capture_button">ஆட்டோ படம்</string>
+
+
+    <string name="slideshow_image_1">ஆரோக்கியமான நெல் இலை</string>
+    <string name="slideshow_image_2">நெல் வெடிப்பு நோய்</string>
+    <string name="slideshow_image_3">பாக்டீரியல் பிளைட்</string>
+    <string name="slideshow_image_4">பழுப்பு புள்ளி நோய்</string>
+    <string name="capture_photo">புகைப்படம் எடுக்க</string>
+    <string name="splash_screen_logo">லோகோ</string>
+    <string name="select_language_prompt">மொழி தேர்ந்தெடுக்கவும்</string>
+    <string name="language_icon_desc">மொழி ஐகான்</string>
+    <string name="select_language">மொழி தேர்ந்தெடுக்கவும்</string>
+
+    <string name="user_registration">பயனர் பதிவு</string>
+    <string name="enter_name">பெயரை உள்ளிடவும்</string>
+    <string name="mobile_number">கைபேசி எண்</string>
+    <string name="location">இடம்</string>
+    <string name="fetching_location">இடம் கண்டறியப்படுகிறது...</string>
+    <string name="select_state">மாநிலத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="select_district">மாவட்டத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="select_block">வட்டாரத்தைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="select_rice_variety">அரிசி வகையைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="select_crop_duration">பயிர் கால அளவைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="submit_report">அறிக்கையைச் சமர்ப்பிக்கவும்</string>
+    <string name="please_fill_all_fields">அனைத்து விவரங்களையும் பூர்த்தி செய்யவும்</string>
+    <string name="registered_successfully">வெற்றிகரமாக பதிவு செய்யப்பட்டது!</string>
+    <string name="location_permission_required">இருப்பிட அனுமதி தேவை!</string>
+    <string name="please_enable_location">இருப்பிட சேவைகளை இயக்கவும்</string>
+    <string name="please_wait_location">இருப்பிடம் கிடைக்கும் வரை காத்திருக்கவும்</string>
+    <string name="submit">சமர்ப்பிக்கவும்</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="ok">சரி</string>
+    <string name="loading">ஏற்றுகிறது...</string>
+    <string name="segmentation">பிரித்தல்</string>
+    <string name="segmentation_result">பிரித்தல் முடிவு</string>
+    <string name="processing">செயலாக்கம்</string>
+    <string name="register_button">பதிவுசெய்</string>
+
+
+
+    <string name="camera_permission_required">கேமரா அனுமதி தேவை</string>
+    <string name="capture_cancelled">கேப்சர் ரத்து செய்யப்பட்டது</string>
+    <string name="failed_to_get_image">பிடிக்கப்பட்ட படத்தைப் பெற முடியவில்லை</string>
+    <string name="onnx_model_not_ready">ONNX மாதிரி தயாராக இல்லை</string>
+    <string name="processing_image">படம் செயலாக்கப்படுகிறது, காத்திருக்கவும்...</string>
+    <string name="segmentation_successful">பிரித்தல் வெற்றி!</string>
+    <string name="segmentation_failed_null_bitmap">பிரித்தல் தோல்வி: பூஜ்ய பிட்மேப் வழங்கப்பட்டது</string>
+    <string name="segmentation_failed_null_result">பிரித்தல் தோல்வி: பூஜ்ய முடிவு</string>
+    <string name="failed_to_process_image">படத்தைச் செயல்படுத்த முடியவில்லை</string>
+    <string name="failed_to_load_onnx">ONNX மாதிரியை ஏற்ற முடியவில்லை</string>
+    <string name="error_creating_file">படக் கோப்பை உருவாக்குவதில் பிழை</string>
+    <string name="no_camera_app">கேமரா செயலி எதுவும் கண்டறியப்படவில்லை</string>
+    <string name="storage_permission_required">சேமிப்பக அனுமதி தேவை</string>
+
+
+
+    <string name="welcome_message">கீழே உள்ள விருப்பங்களைப் பயன்படுத்தி நெல் இலை நோய்களை அடையாளம் காணவும்.</string>
+    <string name="auto_capture">தானியங்கு பிடிப்பு முறை</string>
+    <string name="manual_capture">கையேடு பிடிப்பு முறை</string>
+    <string name="choose_from_gallery">கேலரியில் இருந்து தேர்ந்தெடுக்கவும்</string>
+
+    <string name="no_image_found">படம் எதுவும் கண்டறியப்படவில்லை</string>
+    <string name="rice_leaf_detected">நெல் இலை கண்டறியப்பட்டது (%d%%)</string>
+    <string name="not_rice_leaf">இது நெல் இலை போல் தெரியவில்லை (%d%%), மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="segmentation_failed">பிரித்தல் தோல்வி. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="segmentation_result_null">பிரித்தல் முடிவு பூஜ்யம்</string>
+    <string name="check_disease">நோயைச் சரிபார்க்கவும்</string>
+    <string name="check_disease_disabled">நோயைச் சரிபார்க்கவும்</string>
+    <string name="detection_successful">✓ கண்டறிதல் வெற்றி! நம்பிக்கை: %d%%</string>
+    <string name="low_confidence">குறைந்த நம்பிக்கை: %d%%</string>
+    <string name="suggestion_improve_quality">படத்தின் தரத்தை மேம்படுத்த முயற்சிக்கவும் அல்லது தெளிவான இலையின் புகைப்படத்தை எடுக்கவும்</string>
+    <string name="suggestion_clearer_image">தெளிவான, நல்ல வெளிச்சம் கொண்ட இலையின் படத்தை எடுக்க முயற்சிக்கவும்</string>
+    <string name="suggestion_better_lighting">சிறந்த வெளிச்சம் மற்றும் இலையில் கவனம் செலுத்த முயற்சிக்கவும்</string>
+    <string name="suggestion_leaf_not_recognized">இலையின் வகை அங்கீகரிக்கப்படவில்லை. வேறு ஒரு நெல் இலையை முயற்சிக்கவும்</string>
+    <string name="failed_to_load_image">படத்தை ஏற்ற முடியவில்லை</string>
+
+
+    <string name="no_image_provided">படம் வழங்கப்படவில்லை</string>
+    <string name="failed_to_read_image">படத்தைப் படிக்க முடியவில்லை</string>
+    <string name="image_loading_failed">படம் ஏற்ற முடியவில்லை</string>
+    <string name="classification_failed">நோய் வகைப்பாடு தோல்வி</string>
+    <string name="classification_error">வகைப்பாட்டில் பிழை</string>
+    <string name="analyzing_image">படம் பகுப்பாய்வு செய்யப்படுகிறது...</string>
+    <string name="view_remedies">தீர்வுகளைப் பார்க்கவும்</string>
+    <string name="disease_result_format">நோய்: %s (%d%%)</string>
+    <string name="severity_label">தீவிரம்</string>
+    <string name="disease_blb">பாக்டீரியா இலைக்கருகல் (BLB)</string>
+    <string name="disease_brown_spot">பழுப்புப் புள்ளி</string>
+    <string name="disease_healthy">ஆரோக்கியமான இலை</string>
+    <string name="disease_leaf_blast">இலை வெடிப்பு</string>
+    <string name="disease_tungro">டுங்ரோ</string>
+    <string name="severity_stage_1">நிலை 1 (லேசானது)</string>
+    <string name="severity_stage_2">நிலை 2 (மிதமானது)</string>
+    <string name="severity_stage_3">நிலை 3 (கடுமையானது)</string>
+    <string name="severity_stage_4">நிலை 4 (மிகவும் கடுமையானது)</string>
+    <string name="severity_stage_5">நிலை 5 (அதிதீவிரமானது)</string>
+
+
+
+
+    <string name="disease_info_loading">நோய் தகவல் ஏற்றப்படுகிறது...</string>
+    <string name="remedies_section_title">பரிந்துரைக்கப்பட்ட தீர்வுகள்</string>
+    <string name="contact_officer_section">வேளாண் அலுவலர் தொடர்பு</string>
+    <string name="loading_officer_info">அலுவலர் தகவல் ஏற்றப்படுகிறது...</string>
+    <string name="contact_via_sms">எஸ்எம்எஸ் மூலம் தொடர்பு</string>
+    <string name="go_home">முகப்பு</string>
+    <string name="new_scan">புதிய ஸ்கேன்</string>
+    <string name="disease_info_format">நோய்: %s (%s%%)</string>
+    <string name="severity">தீவிரம்</string>
+    <string name="officer_info_format">%s வட்டாரத்திற்கான அலுவலர்\nகைபேசி: %s</string>
+    <string name="no_officer_found">%s வட்டாரத்திற்கு அலுவலர் யாரும் கண்டறியப்படவில்லை</string>
+    <string name="officer_info_not_available">அலுவலர் தகவல் கிடைக்கவில்லை</string>
+    <string name="sms_sent_success">வேளாண் அலுவலருக்கு எஸ்எம்எஸ் அனுப்பப்பட்டது</string>
+    <string name="sms_message_template">பண்ணை எச்சரிக்கை: %3$s, %4$s வட்டாரத்தில் இருந்து %1$s (%2$s). பயிர்: %5$s (%6$s). கண்டறியப்பட்டது: %7$s %8$s. தயவுசெய்து தொடர்பு கொள்ளவும்.</string>
+    <string name="remedy_1_title">உடனடி நடவடிக்கை</string>
+    <string name="remedy_2_title">இரசாயன சிகிச்சை</string>
+    <string name="remedy_3_title">தடுப்பு நடவடிக்கைகள்</string>
+    <string name="blb_remedy_1">பரவுவதைத் தடுக்க பாதிக்கப்பட்ட செடிகளை உடனடியாக அகற்றவும் மற்றும் எரிக்கவும்</string>
+    <string name="blb_remedy_2">ஸ்ட்ரெப்டோமைசின் சல்பேட் அல்லது காப்பர் அடிப்படையிலான பாக்டீரிசைடுகளை தெளிக்கவும்</string>
+    <string name="blb_remedy_3">நோய் இல்லாத விதைகளைப் பயன்படுத்தவும் மற்றும் சரியான வயல் சுகாதாரத்தை பராமரிக்கவும்</string>
+    <string name="brown_spot_remedy_1">பயிரின் ஆரோக்கியத்தை மேம்படுத்த சமச்சீர் உரங்களைப் பயன்படுத்தவும்</string>
+    <string name="brown_spot_remedy_2">மேன்கோசெப் அல்லது கார்பெண்டாசிம் பூஞ்சைக் கொல்லிகளைத் தெளிக்கவும்</string>
+    <string name="brown_spot_remedy_3">நீர்ப் பற்றாக்குறையைத் தவிர்த்து, சரியான நீர்ப்பாசனத்தை பராமரிக்கவும்</string>
+    <string name="leaf_blast_remedy_1">பாதிக்கப்பட்ட இலைகளை அகற்றவும் மற்றும் வயல் சுகாதாரத்தை பராமரிக்கவும்</string>
+    <string name="leaf_blast_remedy_2">ட்ரைசைக்ளசோல் அல்லது ஐசோபுரோதியோலேன் பூஞ்சைக் கொல்லிகளைப் பயன்படுத்தவும்</string>
+    <string name="leaf_blast_remedy_3">எதிர்ப்புச் சக்தி கொண்ட வகைகளைப் பயன்படுத்தவும் மற்றும் அதிகப்படியான நைட்ரஜனைத் தவிர்க்கவும்</string>
+    <string name="tungro_remedy_1">பாதிக்கப்பட்ட செடிகளை அகற்றவும் மற்றும் பச்சைத் தத்துப்பூச்சி (leafhopper) கடத்திகளைக் கட்டுப்படுத்தவும்</string>
+    <string name="tungro_remedy_2">இமிடாக்ளோப்ரிட் போன்ற முறையான பூச்சிக்கொல்லிகளைப் பயன்படுத்தவும்</string>
+    <string name="tungro_remedy_3">எதிர்ப்புச் சக்தி கொண்ட வகைகளை வளர்க்கவும் மற்றும் ஒரே நேரத்தில் நடவு செய்யவும்</string>
+    <string name="healthy_remedy_1">நல்ல வேளாண் நடைமுறைகள் மற்றும் வழக்கமான கண்காணிப்பைத் தொடரவும்</string>
+    <string name="healthy_remedy_2">சரியான சத்து சமநிலை மற்றும் நீர்ப்பாசனத்தை பராமரிக்கவும்</string>
+    <string name="healthy_remedy_3">பயிர் சுழற்சி மற்றும் வயல் சுகாதாரத்தை செயல்படுத்தவும்</string>
+    <string name="general_remedy_1">குறிப்பிட்ட பரிந்துரைகளுக்கு வேளாண் அலுவலரை அணுகவும்</string>
+    <string name="general_remedy_2">சரியான வயல் சுகாதாரம் மற்றும் கண்காணிப்பை பராமரிக்கவும்</string>
+    <string name="general_remedy_3">சான்றளிக்கப்பட்ட விதைகளைப் பயன்படுத்தவும் மற்றும் பரிந்துரைக்கப்பட்ட நடைமுறைகளைப் பின்பற்றவும்</string>
+</resources>

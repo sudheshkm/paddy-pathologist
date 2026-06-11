@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.camera:camera-camera2:1.2.3@aar">
+    <ANNOTATIONS>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/6ae7314f240af260529a17f121a14a27/transformed/jetified-camera-camera2-1.2.3/annotations.zip!/" />
+    </ANNOTATIONS>
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-4/6ae7314f240af260529a17f121a14a27/transformed/jetified-camera-camera2-1.2.3/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/6ae7314f240af260529a17f121a14a27/transformed/jetified-camera-camera2-1.2.3/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-4/6ae7314f240af260529a17f121a14a27/transformed/jetified-camera-camera2-1.2.3/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.camera/camera-camera2/1.2.3/2bb28401ab0e3df4011441434ca722d7ad5aff38/camera-camera2-1.2.3-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

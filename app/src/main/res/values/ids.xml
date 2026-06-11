@@ -1,0 +1,9 @@
+<resources>
+    <item name="btnGallery" type="id" />
+    <item name="btnManual" type="id" />
+    <item name="viewPager" type="id" />
+    <item name="btnAuto" type="id" />
+    <item name="imgSeg" type="id" />
+    <item name="txtResult" type="id" />
+    <item name="btnCheckDisease" type="id" />
+</resources>

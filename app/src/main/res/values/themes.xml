@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="Theme.MLWithTensorFlowLite" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/onSecondary</item>
+
+        <!-- Background and foreground -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/onBackground</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Optional: no action bar variant -->
+    <style name="Theme.MLWithTensorFlowLite.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.MLWithTensorFlowLite.AppBarOverlay"
+        parent="ThemeOverlay.Material3.Dark.ActionBar" />
+    <style name="Theme.MLWithTensorFlowLite.PopupOverlay"
+        parent="ThemeOverlay.Material3.Light" />
+
+    <!-- Dark theme variant -->
+    <style name="Base.Theme.RiceDiseaseApp.Dark" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorSurface">@color/gray_900</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="android:colorBackground">@color/gray_900</item>
+        <item name="colorOnBackground">@color/white</item>
+        <item name="colorOutline">@color/gray_700</item>
+    </style>
+
+</resources>

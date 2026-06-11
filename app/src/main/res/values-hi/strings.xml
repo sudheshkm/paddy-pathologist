@@ -1,0 +1,162 @@
+<resources>
+    <string name="app_name">धान रोग विशेषज्ञ</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="navigation_drawer_open">नेविगेशन ड्रॉअर खोलें</string>
+    <string name="navigation_drawer_close">नेविगेशन ड्रॉअर बंद करें</string>
+    <string name="nav_header_title">एंड्रॉइड स्टूडियो</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">नेविगेशन हेडर</string>
+    <string name="action_settings">सेटिंग्स</string>
+
+
+    <string name="intro">किसानों को बेहतर खेती में मदद करने के लिए\nBLB और धान रोग पहचान ऐप</string>
+    <string name="how_to_use">कैसे उपयोग करें: BLB चरण पहचानने के लिए धान की पत्ती की फोटो लें या अपलोड करें।</string>
+    <string name="get_started">शुरू करें</string>
+    <string name="watch_demo">डेमो देखें</string>
+    <string name="help">सहायता</string>
+
+    <string name="menu_home">होम</string>
+    <string name="menu_gallery">गैलरी</string>
+    <string name="menu_slideshow">स्लाइडशो</string>
+    <string name="captured_image">कैप्चर की गई छवि</string>
+    <string name="classified_as">वर्गीकृत</string>
+
+
+    <string name="launch_gallery">गैलरी खोलें</string>
+
+
+    <string name="auto_capture_button">ऑटो कैप्चर</string>
+
+
+    <string name="slideshow_image_1">स्वस्थ धान की पत्ती</string>
+    <string name="slideshow_image_2">धान ब्लास्ट रोग</string>
+    <string name="slideshow_image_3">बैक्टीरियल ब्लाइट</string>
+    <string name="slideshow_image_4">भूरी धब्बा रोग</string>
+    <string name="capture_photo">फोटो खींचें</string>
+    <string name="splash_screen_logo">लोगो</string>
+    <string name="select_language_prompt">भाषा चुनें</string>
+    <string name="language_icon_desc">भाषा आइकन</string>
+    <string name="select_language">भाषा चुनें</string>
+    <string name="user_registration">उपयोगकर्ता पंजीकरण</string>
+    <string name="enter_name">नाम दर्ज करें</string>
+    <string name="mobile_number">मोबाइल नंबर</string>
+    <string name="location">स्थान</string>
+    <string name="fetching_location">स्थान प्राप्त हो रहा है...</string>
+    <string name="select_state">राज्य चुनें</string>
+    <string name="select_district">ज़िला चुनें</string>
+    <string name="select_block">ब्लॉक चुनें</string>
+    <string name="select_rice_variety">चावल की किस्म चुनें</string>
+    <string name="select_crop_duration">फसल की अवधि चुनें</string>
+    <string name="submit_report">रिपोर्ट सबमिट करें</string>
+    <string name="please_fill_all_fields">कृपया सभी फ़ील्ड भरें</string>
+    <string name="registered_successfully">सफलतापूर्वक पंजीकृत!</string>
+    <string name="location_permission_required">स्थान की अनुमति आवश्यक है!</string>
+    <string name="please_enable_location">कृपया स्थान सेवाएँ सक्षम करें</string>
+    <string name="please_wait_location">कृपया स्थान उपलब्ध होने की प्रतीक्षा करें</string>
+    <string name="submit">सबमिट करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="ok">ठीक है</string>
+    <string name="loading">लोड हो रहा है...</string>
+
+    <string name="segmentation">खंडीकरण</string>
+    <string name="segmentation_result">खंडीकरण परिणाम</string>
+    <string name="processing">प्रसंस्करण</string>
+    <string name="register_button">पंजीकरण करें</string>
+
+
+
+    <string name="camera_permission_required">कैमरे की अनुमति आवश्यक है</string>
+    <string name="capture_cancelled">कैप्चर रद्द किया गया</string>
+    <string name="failed_to_get_image">कैप्चर की गई इमेज नहीं मिली</string>
+    <string name="onnx_model_not_ready">ONNX मॉडल तैयार नहीं है</string>
+    <string name="processing_image">इमेज प्रोसेस हो रही है, कृपया प्रतीक्षा करें...</string>
+    <string name="segmentation_successful">खंडीकरण सफल!</string>
+    <string name="segmentation_failed_null_bitmap">खंडीकरण विफल: शून्य बिटमैप लौटाया गया</string>
+    <string name="segmentation_failed_null_result">खंडीकरण विफल: शून्य परिणाम</string>
+    <string name="failed_to_process_image">इमेज प्रोसेस करने में विफल</string>
+    <string name="failed_to_load_onnx">ONNX मॉडल लोड करने में विफल</string>
+    <string name="error_creating_file">इमेज फ़ाइल बनाने में त्रुटि</string>
+    <string name="no_camera_app">कोई कैमरा ऐप नहीं मिला</string>
+    <string name="storage_permission_required">स्टोरेज की अनुमति आवश्यक है</string>
+
+
+    <string name="welcome_message">नीचे दिए गए विकल्पों का उपयोग करके चावल के पत्ते के रोगों की पहचान करें।</string>
+    <string name="auto_capture">ऑटो कैप्चर मोड</string>
+    <string name="manual_capture">मैन्युअल कैप्चर मोड</string>
+    <string name="choose_from_gallery">गैलरी से चुनें</string>
+
+    <string name="no_image_found">कोई इमेज नहीं मिली</string>
+    <string name="rice_leaf_detected">चावल का पत्ता पाया गया (%d%%)</string>
+    <string name="not_rice_leaf">यह चावल का पत्ता नहीं लगता है (%d%%), कृपया पुनः प्रयास करें।</string>
+    <string name="segmentation_failed">खंडीकरण विफल। कृपया पुनः प्रयास करें।</string>
+    <string name="segmentation_result_null">खंडीकरण परिणाम शून्य है</string>
+    <string name="check_disease">रोग की जाँच करें</string>
+    <string name="check_disease_disabled">रोग की जाँच करें</string>
+    <string name="detection_successful">✓ पता लगाना सफल! आत्मविश्वास: %d%%</string>
+    <string name="low_confidence">कम आत्मविश्वास: %d%%</string>
+    <string name="suggestion_improve_quality">इमेज की गुणवत्ता सुधारने या पत्ते की स्पष्ट तस्वीर लेने का प्रयास करें</string>
+    <string name="suggestion_clearer_image">एक स्पष्ट, अच्छी रोशनी वाली पत्ते की इमेज लेने का प्रयास करें</string>
+    <string name="suggestion_better_lighting">बेहतर रोशनी का प्रयास करें और पत्ते पर ध्यान केंद्रित करें</string>
+    <string name="suggestion_leaf_not_recognized">पत्ते का प्रकार पहचाना नहीं जा सकता है। किसी अन्य चावल के पत्ते का प्रयास करें</string>
+    <string name="failed_to_load_image">इमेज लोड करने में विफल</string>
+
+
+    <string name="no_image_provided">कोई इमेज प्रदान नहीं की गई</string>
+    <string name="failed_to_read_image">इमेज पढ़ने में विफल</string>
+    <string name="image_loading_failed">इमेज लोड करने में विफल</string>
+    <string name="classification_failed">रोग वर्गीकरण विफल</string>
+    <string name="classification_error">वर्गीकरण में त्रुटि</string>
+    <string name="analyzing_image">इमेज का विश्लेषण हो रहा है...</string>
+    <string name="view_remedies">उपचार देखें</string>
+    <string name="disease_result_format">रोग: %s (%d%%)</string>
+    <string name="severity_label">गंभीरता</string>
+    <string name="disease_blb">जीवाणु पत्ती झुलसा रोग (BLB)</string>
+    <string name="disease_brown_spot">भूरा धब्बा</string>
+    <string name="disease_healthy">स्वस्थ पत्ता</string>
+    <string name="disease_leaf_blast">पत्ती प्रध्वंस</string>
+    <string name="disease_tungro">टुंग्रो</string>
+    <string name="severity_stage_1">चरण 1 (हल्का)</string>
+    <string name="severity_stage_2">चरण 2 (मध्यम)</string>
+    <string name="severity_stage_3">चरण 3 (गंभीर)</string>
+    <string name="severity_stage_4">चरण 4 (अत्यंत गंभीर)</string>
+    <string name="severity_stage_5">चरण 5 (बहुत गंभीर)</string>
+
+
+
+    <string name="disease_info_loading">रोग की जानकारी लोड हो रही है...</string>
+    <string name="remedies_section_title">सुझाए गए उपचार</string>
+    <string name="contact_officer_section">कृषि अधिकारी संपर्क</string>
+    <string name="loading_officer_info">अधिकारी की जानकारी लोड हो रही है...</string>
+    <string name="contact_via_sms">एसएमएस द्वारा संपर्क करें</string>
+    <string name="go_home">होम</string>
+    <string name="new_scan">नया स्कैन</string>
+    <string name="disease_info_format">रोग: %s (%s%%)</string>
+    <string name="severity">गंभीरता</string>
+    <string name="officer_info_format">ब्लॉक %s के अधिकारी\nमोबाइल: %s</string>
+    <string name="no_officer_found">ब्लॉक %s के लिए कोई अधिकारी नहीं मिला</string>
+    <string name="officer_info_not_available">अधिकारी की जानकारी उपलब्ध नहीं है</string>
+    <string name="sms_sent_success">कृषि अधिकारी को एसएमएस भेजा गया</string>
+    <string name="sms_message_template">खेत अलर्ट: %1$s (%2$s) ब्लॉक %4$s, %3$s से। फसल: %5$s (%6$s)। पाया गया: %7$s %8$s। कृपया संपर्क करें।</string>
+    <string name="remedy_1_title">तत्काल कार्रवाई</string>
+    <string name="remedy_2_title">रासायनिक उपचार</string>
+    <string name="remedy_3_title">निवारक उपाय</string>
+    <string name="blb_remedy_1">फैलने से रोकने के लिए संक्रमित पौधों को तुरंत हटाकर जला दें</string>
+    <string name="blb_remedy_2">स्ट्रेप्टोमाइसिन सल्फेट या कॉपर-आधारित जीवाणुनाशकों का छिड़काव करें</string>
+    <string name="blb_remedy_3">रोग मुक्त बीजों का उपयोग करें और उचित खेत स्वच्छता बनाए रखें</string>
+    <string name="brown_spot_remedy_1">पौधों के स्वास्थ्य में सुधार के लिए संतुलित उर्वरकों का प्रयोग करें</string>
+    <string name="brown_spot_remedy_2">मैनकोजेब या कार्बेन्डाजिम फफूंदनाशकों का छिड़काव करें</string>
+    <string name="brown_spot_remedy_3">पानी के तनाव से बचें और उचित सिंचाई बनाए रखें</string>
+    <string name="leaf_blast_remedy_1">संक्रमित पत्तियों को हटा दें और खेत की स्वच्छता बनाए रखें</string>
+    <string name="leaf_blast_remedy_2">ट्राइसाइक्लाज़ोल या आइसोप्रोथियोलेन फफूंदनाशकों का प्रयोग करें</string>
+    <string name="leaf_blast_remedy_3">प्रतिरोधी किस्मों का उपयोग करें और अतिरिक्त नाइट्रोजन से बचें</string>
+    <string name="tungro_remedy_1">संक्रमित पौधों को हटा दें और हरे पत्ती फुदके (ग्रीन लीफ हॉपर) वाहकों को नियंत्रित करें</string>
+    <string name="tungro_remedy_2">इमिडाक्लोप्रिड जैसे प्रणालीगत कीटनाशकों का प्रयोग करें</string>
+    <string name="tungro_remedy_3">प्रतिरोधी किस्में उगाएँ और समकालिक रोपण करें</string>
+    <string name="healthy_remedy_1">अच्छी कृषि पद्धतियों और नियमित निगरानी को जारी रखें</string>
+    <string name="healthy_remedy_2">उचित पोषक तत्व संतुलन और सिंचाई बनाए रखें</string>
+    <string name="healthy_remedy_3">फसल चक्र और खेत स्वच्छता लागू करें</string>
+    <string name="general_remedy_1">विशिष्ट सिफारिशों के लिए कृषि अधिकारी से सलाह लें</string>
+    <string name="general_remedy_2">उचित खेत स्वच्छता और निगरानी बनाए रखें</string>
+    <string name="general_remedy_3">प्रमाणित बीजों का उपयोग करें और अनुशंसित तरीकों का पालन करें</string>
+
+</resources>

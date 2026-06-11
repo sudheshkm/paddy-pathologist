@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "594869834533",
+    "project_id": "paddypathologist",
+    "storage_bucket": "paddypathologist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594869834533:android:b9e3ed478ddf5d6c5040cc",
+        "android_client_info": {
+          "package_name": "app.ij.mlwithtensorflowlite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9e1cndWc8lJX26HZutbgrk9ShWM6hzeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
